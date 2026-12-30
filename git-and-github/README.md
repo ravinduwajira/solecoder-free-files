@@ -9,6 +9,8 @@ These files go with the SoleCoder video "Git and GitHub in 1 Hour".
 | `homework.md` | Your ten-minute homework, step by step |
 | `practice-folder/` | A small website with a real history, and a bug in it |
 
+**Get the practice folder from the zip:** download [git-and-github-files.zip](git-and-github-files.zip?raw=true) and unpack it. The folder has its own Git history, so GitHub can't show it here.
+
 You need Git (free, from git-scm.com). On Windows, open the folder, right-click, and choose "Open Git Bash here".
 
 ## Who did it?
