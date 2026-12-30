@@ -1,0 +1,31 @@
+body {
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 12px;
+  text-align: center;
+  font-family: sans-serif;
+  color: #2b2a4c;
+  background: #fff8e6;
+}
+
+h1 { margin: 8px; }
+
+canvas {
+  width: 100%;
+  border: 4px solid #2b2a4c;
+  border-radius: 12px;
+  box-sizing: border-box;
+  touch-action: none; /* the page doesn't scroll while you play with a finger */
+}
+
+ol { display: inline-block; text-align: left; font-size: 20px; }
+input, button { font-size: 18px; padding: 6px 12px; }
+#error { color: #d9402f; }
+
+.shake { animation: shake 0.3s; }
+
+@keyframes shake {
+  25% { transform: translateX(-10px); }
+  50% { transform: translateX(10px); }
+  75% { transform: translateX(-6px); }
+}
